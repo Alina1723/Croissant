@@ -1,0 +1,16 @@
+body {
+  background-color: #ffc56d;
+  text-align: center;
+}
+
+a {
+  color: brown;
+}
+
+img {
+  max-width: 400px;
+}
+.image {
+  display: flex;
+  justify-content: center;
+}
